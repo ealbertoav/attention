@@ -1,0 +1,11 @@
+pillow
+tensorflow
+transformers==4.57.3  # Pinned version - see security notes below
+# Security Note (2026-01-02):
+# CVE-2025-14920, CVE-2025-14930 affect Perceiver/GLM4 models (not BERT).
+# These are 0-day vulnerabilities with no patch available yet.
+# Our usage (BERT only, official Hub source) has LOW risk exposure.
+# Monitor https://github.com/huggingface/transformers/security for updates.
+
+torch
+numpy
